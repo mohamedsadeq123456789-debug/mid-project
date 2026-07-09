@@ -1,0 +1,175 @@
+body{
+    margin: 0;
+    background: #fff;
+}
+
+.navbar{
+
+background:#000;
+height:80px;
+
+}
+
+.logo{
+
+height:60px;
+width:auto;
+
+}
+
+.brand-text{
+
+color:white;
+font-weight:bold;
+font-size:17px;
+white-space:nowrap;
+
+}
+
+.navbar-nav{
+
+align-items:center;
+
+}
+
+.nav-link{
+
+color:white !important;
+font-size:17px;
+font-weight:500;
+margin-left:25px;
+white-space:nowrap;
+
+}
+
+.nav-link:hover{
+
+color:#c9a227 !important;
+
+}
+
+.dropdown-toggle::after{
+
+vertical-align:middle;
+margin-left:7px;
+
+}
+
+.dropdown-menu{
+
+border-radius:12px;
+
+}
+
+.hero{
+    height:100%;
+    overflow:hidden;
+    position:relative;
+}
+
+
+.hero-img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+/*section1*/
+
+.moment-card{
+    height:570px;
+    cursor:pointer;
+    transition:.3s;
+    
+}
+
+.moment-card:hover{
+    transform:scale(1.02);
+}
+
+.card-img{
+    height:100%;
+    object-fit:cover;
+}
+
+.card-img-overlay{
+    background:linear-gradient(to top,
+    rgba(0,0,0,.65),
+    rgba(0,0,0,.15),
+    transparent);
+}
+
+.badge{
+    border-radius:20px;
+    padding:7px 12px;
+    font-size:.8rem;
+}
+
+/*section2*/
+
+.match-card{
+
+    border:1px solid #ddd;
+    border-radius:0;
+    transition:.3s;
+
+}
+
+.match-card:hover{
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+}
+
+.flag{
+
+    width:44px;
+    height:30px;
+    object-fit:cover;
+    border:1px solid #ddd;
+
+}
+
+.team-name{
+
+    font-size:1.5rem;
+
+}
+
+.match-time{
+
+    font-size:3rem;
+    font-weight:400;
+    margin:0;
+
+}
+
+/* Ticket Form */
+
+.booking-card{
+    border-radius:18px;
+}
+
+.booking-card .form-control,
+.booking-card .form-select{
+    height:50px;
+    border-radius:10px;
+}
+
+.booking-card .form-control:focus,
+.booking-card .form-select:focus{
+    box-shadow:0 0 8px rgba(201,162,39,.35);
+    border-color:#c9a227;
+}
+
+.booking-card .btn{
+    border-radius:10px;
+    height:50px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.booking-card .btn:hover{
+    background:#c9a227;
+    color:#000;
+}
+/*section4*/
